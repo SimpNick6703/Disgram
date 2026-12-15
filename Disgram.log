@@ -38538,3 +38538,629 @@ https://t.me/stepleaker/760
 2026-12-15 12:04:57,964 [main] INFO: Successfully generated new GitHub App installation token
 2026-12-15 12:04:57,974 [main] INFO: Git authentication configured for repository: SimpNick6703/Disgram.git
 2026-12-15 12:04:59,817 [main] INFO: Log files to be committed: Disgram.log
+2026-12-15 12:06:03,019 [main] INFO: Successfully pulled latest repository state
+2026-12-15 12:06:03,019 [main] INFO: Repository updated with latest changes
+2026-12-15 12:06:03,028 [main] INFO: Chunked 5 channels into 2 worker groups
+2026-12-15 12:06:03,028 [main] INFO: Starting Waitress WSGI server on port 10000...
+2026-12-15 12:06:03,029 [main] INFO: Disgram bot is running with health check endpoint.
+2026-12-15 12:06:03,030 [main] INFO: Spawning worker 0 for channels: disgramtest,Team_Gemberry78,Seele_WW_Leak
+2026-12-15 12:06:03,212 [main] INFO: Serving on http://0.0.0.0:10000
+2026-12-15 12:06:13,411 [worker-0] INFO: Scraping messages from Telegram channel: disgramtest (Attempt 1)
+2026-12-15 12:06:14,309 [main] WARNING: Task queue depth is 1
+2026-12-15 12:06:15,210 [worker-0] INFO: Scraping messages from Telegram channel: Team_Gemberry78 (Attempt 1)
+2026-12-15 12:06:15,828 [main] INFO: cryptg detected, it will be used for encryption
+2026-12-15 12:06:19,422 [worker-0] INFO: Scraping messages from Telegram channel: Seele_WW_Leak (Attempt 1)
+2026-12-15 12:06:19,310 [main] WARNING: Task queue depth is 2
+2026-12-15 12:06:19,411 [main] INFO: Connecting to 91.108.56.190:443/TcpFull...
+2026-12-15 12:06:19,462 [main] INFO: Connection to 91.108.56.190:443/TcpFull complete!
+2026-12-15 12:06:19,614 [main] INFO: Telethon connected successfully to DC 5 at 91.108.56.190
+2026-12-15 12:06:24,425 [main] INFO: Spawning worker 1 for channels: waves_wuthering,stepleaker
+2026-12-15 12:06:27,514 [worker-1] INFO: Scraping messages from Telegram channel: waves_wuthering (Attempt 1)
+2026-12-15 12:06:30,214 [worker-1] INFO: Scraping messages from Telegram channel: stepleaker (Attempt 1)
+2026-12-15 12:06:32,609 [main] INFO: Completed full cycle. Sleeping for 300 seconds.
+2026-12-15 12:11:32,610 [main] INFO: Spawning worker 0 for channels: disgramtest,Team_Gemberry78,Seele_WW_Leak
+2026-12-15 12:11:37,709 [worker-0] INFO: Scraping messages from Telegram channel: disgramtest (Attempt 1)
+2026-12-15 12:11:39,714 [worker-0] INFO: Scraping messages from Telegram channel: Team_Gemberry78 (Attempt 1)
+2026-12-15 12:11:42,419 [worker-0] INFO: Scraping messages from Telegram channel: Seele_WW_Leak (Attempt 1)
+2026-12-15 12:11:46,926 [main] INFO: Spawning worker 1 for channels: waves_wuthering,stepleaker
+2026-12-15 12:11:50,419 [worker-1] INFO: Scraping messages from Telegram channel: waves_wuthering (Attempt 1)
+2026-12-15 12:11:54,213 [worker-1] INFO: New message sent: https://t.me/waves_wuthering/14042
+2026-12-15 12:11:56,007 [worker-1] INFO: cryptg detected, it will be used for encryption
+2026-12-15 12:11:56,512 [worker-1] INFO: Connecting to 91.108.56.190:443/TcpFull...
+2026-12-15 12:11:56,516 [worker-1] INFO: Connection to 91.108.56.190:443/TcpFull complete!
+2026-12-15 12:11:56,578 [worker-1] INFO: Telethon connected successfully to DC 5 at 91.108.56.190
+2026-12-15 12:11:56,618 [worker-1] INFO: Starting direct file download in chunks of 131072 at 0, stride 131072
+2026-12-15 12:11:56,674 [worker-1] INFO: Sending message to Discord: https://t.me/waves_wuthering/14042
+2026-12-15 12:11:57,968 [worker-1] INFO: Message sent successfully.
+2026-12-15 12:11:57,968 [worker-1] INFO: Scraping messages from Telegram channel: stepleaker (Attempt 1)
+2026-12-15 12:12:01,921 [main] INFO: Completed full cycle. Sleeping for 300 seconds.
+2026-12-15 12:17:01,923 [main] INFO: Spawning worker 0 for channels: disgramtest,Team_Gemberry78,Seele_WW_Leak
+2026-12-15 12:17:04,820 [worker-0] INFO: Scraping messages from Telegram channel: disgramtest (Attempt 1)
+2026-12-15 12:17:06,009 [worker-0] INFO: Scraping messages from Telegram channel: Team_Gemberry78 (Attempt 1)
+2026-12-15 12:17:08,613 [worker-0] INFO: Scraping messages from Telegram channel: Seele_WW_Leak (Attempt 1)
+2026-12-15 12:17:13,920 [main] INFO: Spawning worker 1 for channels: waves_wuthering,stepleaker
+2026-12-15 12:17:16,817 [worker-1] INFO: Scraping messages from Telegram channel: waves_wuthering (Attempt 1)
+2026-12-15 12:17:20,113 [worker-1] INFO: Scraping messages from Telegram channel: stepleaker (Attempt 1)
+2026-12-15 12:17:22,120 [main] INFO: Completed full cycle. Sleeping for 300 seconds.
+2026-12-15 12:22:22,121 [main] INFO: Spawning worker 0 for channels: disgramtest,Team_Gemberry78,Seele_WW_Leak
+2026-12-15 12:22:25,012 [worker-0] INFO: Scraping messages from Telegram channel: disgramtest (Attempt 1)
+2026-12-15 12:22:25,920 [worker-0] INFO: Scraping messages from Telegram channel: Team_Gemberry78 (Attempt 1)
+2026-12-15 12:22:28,319 [worker-0] INFO: Scraping messages from Telegram channel: Seele_WW_Leak (Attempt 1)
+2026-12-15 12:22:33,614 [main] INFO: Spawning worker 1 for channels: waves_wuthering,stepleaker
+2026-12-15 12:22:36,516 [worker-1] INFO: Scraping messages from Telegram channel: waves_wuthering (Attempt 1)
+2026-12-15 12:22:40,313 [worker-1] INFO: Scraping messages from Telegram channel: stepleaker (Attempt 1)
+2026-12-15 12:22:42,321 [main] INFO: Completed full cycle. Sleeping for 300 seconds.
+2026-12-15 12:27:42,322 [main] INFO: Spawning worker 0 for channels: disgramtest,Team_Gemberry78,Seele_WW_Leak
+2026-12-15 12:27:45,309 [worker-0] INFO: Scraping messages from Telegram channel: disgramtest (Attempt 1)
+2026-12-15 12:27:46,624 [worker-0] INFO: Scraping messages from Telegram channel: Team_Gemberry78 (Attempt 1)
+2026-12-15 12:27:49,114 [worker-0] INFO: Scraping messages from Telegram channel: Seele_WW_Leak (Attempt 1)
+2026-12-15 12:27:53,819 [main] INFO: Spawning worker 1 for channels: waves_wuthering,stepleaker
+2026-12-15 12:27:56,820 [worker-1] INFO: Scraping messages from Telegram channel: waves_wuthering (Attempt 1)
+2026-12-15 12:27:59,911 [worker-1] INFO: Scraping messages from Telegram channel: stepleaker (Attempt 1)
+2026-12-15 12:28:02,518 [main] INFO: Completed full cycle. Sleeping for 300 seconds.
+2026-12-15 12:33:02,520 [main] INFO: Spawning worker 0 for channels: disgramtest,Team_Gemberry78,Seele_WW_Leak
+2026-12-15 12:33:05,509 [worker-0] INFO: Scraping messages from Telegram channel: disgramtest (Attempt 1)
+2026-12-15 12:33:06,911 [worker-0] INFO: Scraping messages from Telegram channel: Team_Gemberry78 (Attempt 1)
+2026-12-15 12:33:09,610 [worker-0] INFO: Scraping messages from Telegram channel: Seele_WW_Leak (Attempt 1)
+2026-12-15 12:33:14,440 [main] INFO: Spawning worker 1 for channels: waves_wuthering,stepleaker
+2026-12-15 12:33:17,710 [worker-1] INFO: Scraping messages from Telegram channel: waves_wuthering (Attempt 1)
+2026-12-15 12:33:21,011 [worker-1] INFO: Scraping messages from Telegram channel: stepleaker (Attempt 1)
+2026-12-15 12:33:23,919 [main] INFO: Completed full cycle. Sleeping for 300 seconds.
+2026-12-15 12:38:23,920 [main] INFO: Spawning worker 0 for channels: disgramtest,Team_Gemberry78,Seele_WW_Leak
+2026-12-15 12:38:27,315 [worker-0] INFO: Scraping messages from Telegram channel: disgramtest (Attempt 1)
+2026-12-15 12:38:28,921 [worker-0] INFO: Scraping messages from Telegram channel: Team_Gemberry78 (Attempt 1)
+2026-12-15 12:38:32,008 [worker-0] INFO: Scraping messages from Telegram channel: Seele_WW_Leak (Attempt 1)
+2026-12-15 12:38:37,507 [main] INFO: Spawning worker 1 for channels: waves_wuthering,stepleaker
+2026-12-15 12:38:40,821 [worker-1] INFO: Scraping messages from Telegram channel: waves_wuthering (Attempt 1)
+2026-12-15 12:38:44,311 [worker-1] INFO: Scraping messages from Telegram channel: stepleaker (Attempt 1)
+2026-12-15 12:38:46,620 [main] INFO: Completed full cycle. Sleeping for 300 seconds.
+2026-12-15 12:43:46,621 [main] INFO: Spawning worker 0 for channels: disgramtest,Team_Gemberry78,Seele_WW_Leak
+2026-12-15 12:43:49,610 [worker-0] INFO: Scraping messages from Telegram channel: disgramtest (Attempt 1)
+2026-12-15 12:43:50,822 [worker-0] INFO: Scraping messages from Telegram channel: Team_Gemberry78 (Attempt 1)
+2026-12-15 12:43:52,814 [worker-0] INFO: Scraping messages from Telegram channel: Seele_WW_Leak (Attempt 1)
+2026-12-15 12:43:57,718 [main] INFO: Spawning worker 1 for channels: waves_wuthering,stepleaker
+2026-12-15 12:44:01,013 [worker-1] INFO: Scraping messages from Telegram channel: waves_wuthering (Attempt 1)
+2026-12-15 12:44:04,810 [worker-1] INFO: New message sent: https://t.me/waves_wuthering/14043
+2026-12-15 12:44:06,215 [worker-1] INFO: cryptg detected, it will be used for encryption
+2026-12-15 12:44:06,614 [worker-1] INFO: Connecting to 91.108.56.190:443/TcpFull...
+2026-12-15 12:44:06,618 [worker-1] INFO: Connection to 91.108.56.190:443/TcpFull complete!
+2026-12-15 12:44:06,699 [worker-1] INFO: Telethon connected successfully to DC 5 at 91.108.56.190
+2026-12-15 12:44:06,926 [worker-1] INFO: Sending message to Discord: https://t.me/waves_wuthering/14043
+2026-12-15 12:44:07,753 [worker-1] INFO: Message sent successfully.
+2026-12-15 12:44:07,754 [worker-1] INFO: Scraping messages from Telegram channel: stepleaker (Attempt 1)
+2026-12-15 12:44:10,837 [main] INFO: Completed full cycle. Sleeping for 300 seconds.
+2026-12-15 12:49:10,838 [main] INFO: Spawning worker 0 for channels: disgramtest,Team_Gemberry78,Seele_WW_Leak
+2026-12-15 12:49:14,017 [worker-0] INFO: Scraping messages from Telegram channel: disgramtest (Attempt 1)
+2026-12-15 12:49:15,319 [worker-0] INFO: Scraping messages from Telegram channel: Team_Gemberry78 (Attempt 1)
+2026-12-15 12:49:17,217 [worker-0] INFO: Scraping messages from Telegram channel: Seele_WW_Leak (Attempt 1)
+2026-12-15 12:49:22,217 [main] INFO: Spawning worker 1 for channels: waves_wuthering,stepleaker
+2026-12-15 12:49:25,221 [worker-1] INFO: Scraping messages from Telegram channel: waves_wuthering (Attempt 1)
+2026-12-15 12:49:28,617 [worker-1] INFO: Scraping messages from Telegram channel: stepleaker (Attempt 1)
+2026-12-15 12:49:32,225 [main] INFO: Completed full cycle. Sleeping for 300 seconds.
+2026-12-15 12:51:19,779 [main] INFO: Got difference for channel 1695568528 updates
+2026-12-15 12:54:32,226 [main] INFO: Spawning worker 0 for channels: disgramtest,Team_Gemberry78,Seele_WW_Leak
+2026-12-15 12:54:35,011 [worker-0] INFO: Scraping messages from Telegram channel: disgramtest (Attempt 1)
+2026-12-15 12:54:36,519 [worker-0] INFO: Scraping messages from Telegram channel: Team_Gemberry78 (Attempt 1)
+2026-12-15 12:54:39,019 [worker-0] INFO: Scraping messages from Telegram channel: Seele_WW_Leak (Attempt 1)
+2026-12-15 12:54:43,626 [main] INFO: Spawning worker 1 for channels: waves_wuthering,stepleaker
+2026-12-15 12:54:47,210 [worker-1] INFO: Scraping messages from Telegram channel: waves_wuthering (Attempt 1)
+2026-12-15 12:54:50,008 [worker-1] INFO: New message sent: https://t.me/waves_wuthering/14044
+2026-12-15 12:54:51,417 [worker-1] INFO: cryptg detected, it will be used for encryption
+2026-12-15 12:54:51,819 [worker-1] INFO: Connecting to 91.108.56.190:443/TcpFull...
+2026-12-15 12:54:51,822 [worker-1] INFO: Connection to 91.108.56.190:443/TcpFull complete!
+2026-12-15 12:54:51,956 [worker-1] INFO: Telethon connected successfully to DC 5 at 91.108.56.190
+2026-12-15 12:54:52,008 [worker-1] INFO: Starting direct file download in chunks of 131072 at 0, stride 131072
+2026-12-15 12:54:52,155 [worker-1] INFO: Starting direct file download in chunks of 131072 at 0, stride 131072
+2026-12-15 12:54:52,246 [worker-1] INFO: Starting direct file download in chunks of 131072 at 0, stride 131072
+2026-12-15 12:54:52,317 [worker-1] INFO: Starting direct file download in chunks of 131072 at 0, stride 131072
+2026-12-15 12:54:52,360 [worker-1] INFO: Sending message to Discord: https://t.me/waves_wuthering/14044
+2026-12-15 12:54:54,694 [worker-1] INFO: Message sent successfully.
+2026-12-15 12:54:54,695 [worker-1] INFO: Scraping messages from Telegram channel: stepleaker (Attempt 1)
+2026-12-15 12:54:57,507 [main] INFO: Completed full cycle. Sleeping for 300 seconds.
+2026-12-15 12:59:57,508 [main] INFO: Spawning worker 0 for channels: disgramtest,Team_Gemberry78,Seele_WW_Leak
+2026-12-15 13:00:00,411 [worker-0] INFO: Scraping messages from Telegram channel: disgramtest (Attempt 1)
+2026-12-15 13:00:02,119 [worker-0] INFO: Scraping messages from Telegram channel: Team_Gemberry78 (Attempt 1)
+2026-12-15 13:00:04,221 [worker-0] INFO: Scraping messages from Telegram channel: Seele_WW_Leak (Attempt 1)
+2026-12-15 13:00:09,717 [main] INFO: Spawning worker 1 for channels: waves_wuthering,stepleaker
+2026-12-15 13:00:12,721 [worker-1] INFO: Scraping messages from Telegram channel: waves_wuthering (Attempt 1)
+2026-12-15 13:00:15,815 [worker-1] INFO: Scraping messages from Telegram channel: stepleaker (Attempt 1)
+2026-12-15 13:00:21,818 [main] INFO: Completed full cycle. Sleeping for 300 seconds.
+2026-12-15 13:05:21,819 [main] INFO: Spawning worker 0 for channels: disgramtest,Team_Gemberry78,Seele_WW_Leak
+2026-12-15 13:05:24,820 [worker-0] INFO: Scraping messages from Telegram channel: disgramtest (Attempt 1)
+2026-12-15 13:05:26,217 [worker-0] INFO: Scraping messages from Telegram channel: Team_Gemberry78 (Attempt 1)
+2026-12-15 13:05:28,810 [worker-0] INFO: New message sent: https://t.me/Team_Gemberry78/3056
+2026-12-15 13:05:30,608 [worker-0] INFO: cryptg detected, it will be used for encryption
+2026-12-15 13:05:31,134 [worker-0] INFO: Connecting to 91.108.56.190:443/TcpFull...
+2026-12-15 13:05:31,138 [worker-0] INFO: Connection to 91.108.56.190:443/TcpFull complete!
+2026-12-15 13:05:31,285 [worker-0] INFO: Telethon connected successfully to DC 5 at 91.108.56.190
+2026-12-15 13:05:31,369 [worker-0] INFO: Starting direct file download in chunks of 131072 at 0, stride 131072
+2026-12-15 13:05:31,484 [worker-0] INFO: Sending message to Discord: https://t.me/Team_Gemberry78/3056
+2026-12-15 13:05:33,347 [worker-0] INFO: Message sent successfully.
+2026-12-15 13:05:33,421 [worker-0] INFO: New message sent: https://t.me/Team_Gemberry78/3057
+2026-12-15 13:05:33,508 [worker-0] INFO: Sending message to Discord: https://t.me/Team_Gemberry78/3057
+2026-12-15 13:05:34,073 [worker-0] INFO: Message sent successfully.
+2026-12-15 13:05:34,075 [worker-0] INFO: Scraping messages from Telegram channel: Seele_WW_Leak (Attempt 1)
+2026-12-15 13:05:38,017 [worker-0] INFO: New message sent: https://t.me/Seele_WW_Leak/12169
+2026-12-15 13:05:38,127 [worker-0] INFO: Starting direct file download in chunks of 131072 at 0, stride 131072
+2026-12-15 13:05:38,192 [worker-0] INFO: Sending message to Discord: https://t.me/Seele_WW_Leak/12169
+2026-12-15 13:05:39,420 [worker-0] INFO: Message sent successfully.
+2026-12-15 13:05:39,516 [worker-0] INFO: New message sent: https://t.me/Seele_WW_Leak/12170
+2026-12-15 13:05:39,561 [worker-0] INFO: Sending message to Discord: https://t.me/Seele_WW_Leak/12170
+2026-12-15 13:05:40,040 [worker-0] INFO: Message sent successfully.
+2026-12-15 13:05:41,519 [main] INFO: Spawning worker 1 for channels: waves_wuthering,stepleaker
+2026-12-15 13:05:44,809 [worker-1] INFO: Scraping messages from Telegram channel: waves_wuthering (Attempt 1)
+2026-12-15 13:05:47,716 [worker-1] INFO: Scraping messages from Telegram channel: stepleaker (Attempt 1)
+2026-12-15 13:05:51,015 [main] INFO: Completed full cycle. Sleeping for 300 seconds.
+2026-12-15 13:06:19,849 [main] INFO: Got difference for channel 1695568528 updates
+2026-12-15 13:06:19,903 [main] INFO: Got difference for channel 2356846718 updates
+2026-12-15 13:07:23,166 [main] INFO: Got difference for channel 2356846718 updates
+2026-12-15 13:10:51,016 [main] INFO: Spawning worker 0 for channels: disgramtest,Team_Gemberry78,Seele_WW_Leak
+2026-12-15 13:10:53,821 [worker-0] INFO: Scraping messages from Telegram channel: disgramtest (Attempt 1)
+2026-12-15 13:10:55,017 [worker-0] INFO: Scraping messages from Telegram channel: Team_Gemberry78 (Attempt 1)
+2026-12-15 13:10:59,252 [worker-0] INFO: New message sent: https://t.me/Team_Gemberry78/3058
+2026-12-15 13:11:00,708 [worker-0] INFO: cryptg detected, it will be used for encryption
+2026-12-15 13:11:01,110 [worker-0] INFO: Connecting to 91.108.56.190:443/TcpFull...
+2026-12-15 13:11:01,114 [worker-0] INFO: Connection to 91.108.56.190:443/TcpFull complete!
+2026-12-15 13:11:01,181 [worker-0] INFO: Telethon connected successfully to DC 5 at 91.108.56.190
+2026-12-15 13:11:01,234 [worker-0] INFO: Starting direct file download in chunks of 131072 at 0, stride 131072
+2026-12-15 13:11:01,253 [worker-0] INFO: Starting direct file download in chunks of 131072 at 0, stride 131072
+2026-12-15 13:11:01,265 [worker-0] INFO: Starting direct file download in chunks of 131072 at 0, stride 131072
+2026-12-15 13:11:01,283 [worker-0] INFO: Starting direct file download in chunks of 131072 at 0, stride 131072
+2026-12-15 13:11:01,299 [worker-0] INFO: Starting direct file download in chunks of 131072 at 0, stride 131072
+2026-12-15 13:11:01,314 [worker-0] INFO: Starting direct file download in chunks of 131072 at 0, stride 131072
+2026-12-15 13:11:01,330 [worker-0] INFO: Sending message to Discord: https://t.me/Team_Gemberry78/3058
+2026-12-15 13:11:03,451 [worker-0] INFO: Message sent successfully.
+2026-12-15 13:11:03,452 [worker-0] INFO: Scraping messages from Telegram channel: Seele_WW_Leak (Attempt 1)
+2026-12-15 13:11:09,428 [main] INFO: Spawning worker 1 for channels: waves_wuthering,stepleaker
+2026-12-15 13:11:12,412 [worker-1] INFO: Scraping messages from Telegram channel: waves_wuthering (Attempt 1)
+2026-12-15 13:11:15,316 [worker-1] INFO: Scraping messages from Telegram channel: stepleaker (Attempt 1)
+2026-12-15 13:11:17,718 [main] INFO: Completed full cycle. Sleeping for 300 seconds.
+2026-12-15 13:16:17,719 [main] INFO: Spawning worker 0 for channels: disgramtest,Team_Gemberry78,Seele_WW_Leak
+2026-12-15 13:16:20,607 [worker-0] INFO: Scraping messages from Telegram channel: disgramtest (Attempt 1)
+2026-12-15 13:16:22,019 [worker-0] INFO: Scraping messages from Telegram channel: Team_Gemberry78 (Attempt 1)
+2026-12-15 13:16:25,611 [worker-0] INFO: Scraping messages from Telegram channel: Seele_WW_Leak (Attempt 1)
+2026-12-15 13:16:31,122 [main] INFO: Spawning worker 1 for channels: waves_wuthering,stepleaker
+2026-12-15 13:16:34,911 [worker-1] INFO: Scraping messages from Telegram channel: waves_wuthering (Attempt 1)
+2026-12-15 13:16:38,716 [worker-1] INFO: Scraping messages from Telegram channel: stepleaker (Attempt 1)
+2026-12-15 13:16:40,924 [main] INFO: Completed full cycle. Sleeping for 300 seconds.
+2026-12-15 13:21:41,008 [main] INFO: Spawning worker 0 for channels: disgramtest,Team_Gemberry78,Seele_WW_Leak
+2026-12-15 13:21:44,410 [worker-0] INFO: Scraping messages from Telegram channel: disgramtest (Attempt 1)
+2026-12-15 13:21:48,515 [worker-0] INFO: Scraping messages from Telegram channel: Team_Gemberry78 (Attempt 1)
+2026-12-15 13:21:51,018 [worker-0] INFO: Scraping messages from Telegram channel: Seele_WW_Leak (Attempt 1)
+2026-12-15 13:21:55,426 [main] INFO: Spawning worker 1 for channels: waves_wuthering,stepleaker
+2026-12-15 13:21:58,510 [worker-1] INFO: Scraping messages from Telegram channel: waves_wuthering (Attempt 1)
+2026-12-15 13:22:02,317 [worker-1] INFO: Scraping messages from Telegram channel: stepleaker (Attempt 1)
+2026-12-15 13:22:04,016 [main] INFO: Completed full cycle. Sleeping for 300 seconds.
+2026-12-15 13:27:04,017 [main] INFO: Spawning worker 0 for channels: disgramtest,Team_Gemberry78,Seele_WW_Leak
+2026-12-15 13:27:07,116 [worker-0] INFO: Scraping messages from Telegram channel: disgramtest (Attempt 1)
+2026-12-15 13:27:08,330 [worker-0] INFO: Scraping messages from Telegram channel: Team_Gemberry78 (Attempt 1)
+2026-12-15 13:27:11,619 [worker-0] INFO: Scraping messages from Telegram channel: Seele_WW_Leak (Attempt 1)
+2026-12-15 13:27:16,020 [main] INFO: Spawning worker 1 for channels: waves_wuthering,stepleaker
+2026-12-15 13:27:19,019 [worker-1] INFO: Scraping messages from Telegram channel: waves_wuthering (Attempt 1)
+2026-12-15 13:27:22,214 [worker-1] INFO: Scraping messages from Telegram channel: stepleaker (Attempt 1)
+2026-12-15 13:27:24,722 [main] INFO: Completed full cycle. Sleeping for 300 seconds.
+2026-12-15 13:32:24,723 [main] INFO: Spawning worker 0 for channels: disgramtest,Team_Gemberry78,Seele_WW_Leak
+2026-12-15 13:32:27,711 [worker-0] INFO: Scraping messages from Telegram channel: disgramtest (Attempt 1)
+2026-12-15 13:32:28,720 [worker-0] INFO: Scraping messages from Telegram channel: Team_Gemberry78 (Attempt 1)
+2026-12-15 13:32:31,909 [worker-0] INFO: Scraping messages from Telegram channel: Seele_WW_Leak (Attempt 1)
+2026-12-15 13:32:36,828 [main] INFO: Spawning worker 1 for channels: waves_wuthering,stepleaker
+2026-12-15 13:32:39,819 [worker-1] INFO: Scraping messages from Telegram channel: waves_wuthering (Attempt 1)
+2026-12-15 13:32:42,813 [worker-1] INFO: Scraping messages from Telegram channel: stepleaker (Attempt 1)
+2026-12-15 13:32:45,418 [main] INFO: Completed full cycle. Sleeping for 300 seconds.
+2026-12-15 13:36:20,164 [main] INFO: Got difference for channel 2369427130 updates
+2026-12-15 13:37:45,419 [main] INFO: Spawning worker 0 for channels: disgramtest,Team_Gemberry78,Seele_WW_Leak
+2026-12-15 13:37:48,409 [worker-0] INFO: Scraping messages from Telegram channel: disgramtest (Attempt 1)
+2026-12-15 13:37:49,316 [worker-0] INFO: Scraping messages from Telegram channel: Team_Gemberry78 (Attempt 1)
+2026-12-15 13:37:51,819 [worker-0] INFO: Scraping messages from Telegram channel: Seele_WW_Leak (Attempt 1)
+2026-12-15 13:37:57,017 [main] INFO: Spawning worker 1 for channels: waves_wuthering,stepleaker
+2026-12-15 13:38:00,115 [worker-1] INFO: Scraping messages from Telegram channel: waves_wuthering (Attempt 1)
+2026-12-15 13:38:02,820 [worker-1] INFO: Scraping messages from Telegram channel: stepleaker (Attempt 1)
+2026-12-15 13:38:05,914 [main] INFO: Completed full cycle. Sleeping for 300 seconds.
+2026-12-15 13:43:05,915 [main] INFO: Spawning worker 0 for channels: disgramtest,Team_Gemberry78,Seele_WW_Leak
+2026-12-15 13:43:08,820 [worker-0] INFO: Scraping messages from Telegram channel: disgramtest (Attempt 1)
+2026-12-15 13:43:10,518 [worker-0] INFO: Scraping messages from Telegram channel: Team_Gemberry78 (Attempt 1)
+2026-12-15 13:43:13,316 [worker-0] INFO: Scraping messages from Telegram channel: Seele_WW_Leak (Attempt 1)
+2026-12-15 13:43:18,422 [main] INFO: Spawning worker 1 for channels: waves_wuthering,stepleaker
+2026-12-15 13:43:21,512 [worker-1] INFO: Scraping messages from Telegram channel: waves_wuthering (Attempt 1)
+2026-12-15 13:43:24,822 [worker-1] INFO: New message sent: https://t.me/waves_wuthering/14048
+2026-12-15 13:43:26,219 [worker-1] INFO: cryptg detected, it will be used for encryption
+2026-12-15 13:43:26,615 [worker-1] INFO: Connecting to 91.108.56.190:443/TcpFull...
+2026-12-15 13:43:26,619 [worker-1] INFO: Connection to 91.108.56.190:443/TcpFull complete!
+2026-12-15 13:43:26,741 [worker-1] INFO: Telethon connected successfully to DC 5 at 91.108.56.190
+2026-12-15 13:43:26,801 [worker-1] INFO: Starting direct file download in chunks of 131072 at 0, stride 131072
+2026-12-15 13:43:26,904 [worker-1] INFO: Sending message to Discord: https://t.me/waves_wuthering/14048
+2026-12-15 13:43:28,674 [worker-1] INFO: Message sent successfully.
+2026-12-15 13:43:28,675 [worker-1] INFO: Scraping messages from Telegram channel: stepleaker (Attempt 1)
+2026-12-15 13:43:32,223 [main] INFO: Completed full cycle. Sleeping for 300 seconds.
+2026-12-15 13:48:32,308 [main] INFO: Spawning worker 0 for channels: disgramtest,Team_Gemberry78,Seele_WW_Leak
+2026-12-15 13:48:35,013 [worker-0] INFO: Scraping messages from Telegram channel: disgramtest (Attempt 1)
+2026-12-15 13:48:36,110 [worker-0] INFO: Scraping messages from Telegram channel: Team_Gemberry78 (Attempt 1)
+2026-12-15 13:48:39,412 [worker-0] INFO: Scraping messages from Telegram channel: Seele_WW_Leak (Attempt 1)
+2026-12-15 13:48:44,123 [main] INFO: Spawning worker 1 for channels: waves_wuthering,stepleaker
+2026-12-15 13:48:47,115 [worker-1] INFO: Scraping messages from Telegram channel: waves_wuthering (Attempt 1)
+2026-12-15 13:48:50,811 [worker-1] INFO: Scraping messages from Telegram channel: stepleaker (Attempt 1)
+2026-12-15 13:48:53,223 [main] INFO: Completed full cycle. Sleeping for 300 seconds.
+2026-12-15 13:51:20,138 [main] INFO: Got difference for channel 2369427130 updates
+2026-12-15 13:53:53,308 [main] INFO: Spawning worker 0 for channels: disgramtest,Team_Gemberry78,Seele_WW_Leak
+2026-12-15 13:53:56,222 [worker-0] INFO: Scraping messages from Telegram channel: disgramtest (Attempt 1)
+2026-12-15 13:53:57,412 [worker-0] INFO: Scraping messages from Telegram channel: Team_Gemberry78 (Attempt 1)
+2026-12-15 13:54:00,021 [worker-0] INFO: Scraping messages from Telegram channel: Seele_WW_Leak (Attempt 1)
+2026-12-15 13:54:04,622 [main] INFO: Spawning worker 1 for channels: waves_wuthering,stepleaker
+2026-12-15 13:54:08,117 [worker-1] INFO: Scraping messages from Telegram channel: waves_wuthering (Attempt 1)
+2026-12-15 13:54:11,511 [worker-1] INFO: Scraping messages from Telegram channel: stepleaker (Attempt 1)
+2026-12-15 13:54:13,727 [main] INFO: Completed full cycle. Sleeping for 300 seconds.
+2026-12-15 13:59:13,727 [main] INFO: Spawning worker 0 for channels: disgramtest,Team_Gemberry78,Seele_WW_Leak
+2026-12-15 13:59:16,814 [worker-0] INFO: Scraping messages from Telegram channel: disgramtest (Attempt 1)
+2026-12-15 13:59:17,917 [worker-0] INFO: Scraping messages from Telegram channel: Team_Gemberry78 (Attempt 1)
+2026-12-15 13:59:21,017 [worker-0] INFO: Scraping messages from Telegram channel: Seele_WW_Leak (Attempt 1)
+2026-12-15 13:59:26,422 [main] INFO: Spawning worker 1 for channels: waves_wuthering,stepleaker
+2026-12-15 13:59:29,908 [worker-1] INFO: Scraping messages from Telegram channel: waves_wuthering (Attempt 1)
+2026-12-15 13:59:33,517 [worker-1] INFO: Scraping messages from Telegram channel: stepleaker (Attempt 1)
+2026-12-15 13:59:35,419 [main] INFO: Completed full cycle. Sleeping for 300 seconds.
+2026-12-15 14:04:35,420 [main] INFO: Spawning worker 0 for channels: disgramtest,Team_Gemberry78,Seele_WW_Leak
+2026-12-15 14:04:40,420 [worker-0] INFO: Scraping messages from Telegram channel: disgramtest (Attempt 1)
+2026-12-15 14:04:42,211 [worker-0] INFO: Scraping messages from Telegram channel: Team_Gemberry78 (Attempt 1)
+2026-12-15 14:04:45,818 [worker-0] INFO: Scraping messages from Telegram channel: Seele_WW_Leak (Attempt 1)
+2026-12-15 14:04:51,419 [main] INFO: Spawning worker 1 for channels: waves_wuthering,stepleaker
+2026-12-15 14:04:54,820 [worker-1] INFO: Scraping messages from Telegram channel: waves_wuthering (Attempt 1)
+2026-12-15 14:04:59,021 [worker-1] INFO: Scraping messages from Telegram channel: stepleaker (Attempt 1)
+2026-12-15 14:05:02,842 [main] INFO: Completed full cycle. Sleeping for 300 seconds.
+2026-12-15 14:10:02,844 [main] INFO: Spawning worker 0 for channels: disgramtest,Team_Gemberry78,Seele_WW_Leak
+2026-12-15 14:10:05,911 [worker-0] INFO: Scraping messages from Telegram channel: disgramtest (Attempt 1)
+2026-12-15 14:10:08,219 [worker-0] INFO: Scraping messages from Telegram channel: Team_Gemberry78 (Attempt 1)
+2026-12-15 14:10:11,611 [worker-0] INFO: Scraping messages from Telegram channel: Seele_WW_Leak (Attempt 1)
+2026-12-15 14:10:17,529 [main] INFO: Spawning worker 1 for channels: waves_wuthering,stepleaker
+2026-12-15 14:10:20,911 [worker-1] INFO: Scraping messages from Telegram channel: waves_wuthering (Attempt 1)
+2026-12-15 14:10:24,409 [worker-1] INFO: Scraping messages from Telegram channel: stepleaker (Attempt 1)
+2026-12-15 14:10:27,025 [main] INFO: Completed full cycle. Sleeping for 300 seconds.
+2026-12-15 14:15:27,026 [main] INFO: Spawning worker 0 for channels: disgramtest,Team_Gemberry78,Seele_WW_Leak
+2026-12-15 14:15:30,321 [worker-0] INFO: Scraping messages from Telegram channel: disgramtest (Attempt 1)
+2026-12-15 14:15:32,220 [worker-0] INFO: Scraping messages from Telegram channel: Team_Gemberry78 (Attempt 1)
+2026-12-15 14:15:35,513 [worker-0] INFO: Scraping messages from Telegram channel: Seele_WW_Leak (Attempt 1)
+2026-12-15 14:15:40,317 [main] INFO: Spawning worker 1 for channels: waves_wuthering,stepleaker
+2026-12-15 14:15:43,522 [worker-1] INFO: Scraping messages from Telegram channel: waves_wuthering (Attempt 1)
+2026-12-15 14:15:47,118 [worker-1] INFO: Scraping messages from Telegram channel: stepleaker (Attempt 1)
+2026-12-15 14:15:49,516 [main] INFO: Completed full cycle. Sleeping for 300 seconds.
+2026-12-15 14:20:49,516 [main] INFO: Spawning worker 0 for channels: disgramtest,Team_Gemberry78,Seele_WW_Leak
+2026-12-15 14:20:52,521 [worker-0] INFO: Scraping messages from Telegram channel: disgramtest (Attempt 1)
+2026-12-15 14:20:54,110 [worker-0] INFO: Scraping messages from Telegram channel: Team_Gemberry78 (Attempt 1)
+2026-12-15 14:20:59,311 [worker-0] INFO: Scraping messages from Telegram channel: Seele_WW_Leak (Attempt 1)
+2026-12-15 14:21:04,521 [main] INFO: Spawning worker 1 for channels: waves_wuthering,stepleaker
+2026-12-15 14:21:08,011 [worker-1] INFO: Scraping messages from Telegram channel: waves_wuthering (Attempt 1)
+2026-12-15 14:21:11,220 [worker-1] INFO: Scraping messages from Telegram channel: stepleaker (Attempt 1)
+2026-12-15 14:21:14,926 [main] INFO: Completed full cycle. Sleeping for 300 seconds.
+2026-12-15 14:26:14,927 [main] INFO: Spawning worker 0 for channels: disgramtest,Team_Gemberry78,Seele_WW_Leak
+2026-12-15 14:26:18,509 [worker-0] INFO: Scraping messages from Telegram channel: disgramtest (Attempt 1)
+2026-12-15 14:26:19,810 [worker-0] INFO: Scraping messages from Telegram channel: Team_Gemberry78 (Attempt 1)
+2026-12-15 14:26:23,421 [worker-0] INFO: Scraping messages from Telegram channel: Seele_WW_Leak (Attempt 1)
+2026-12-15 14:26:29,018 [main] INFO: Spawning worker 1 for channels: waves_wuthering,stepleaker
+2026-12-15 14:26:32,519 [worker-1] INFO: Scraping messages from Telegram channel: waves_wuthering (Attempt 1)
+2026-12-15 14:26:35,215 [worker-1] INFO: Scraping messages from Telegram channel: stepleaker (Attempt 1)
+2026-12-15 14:26:38,223 [main] INFO: Completed full cycle. Sleeping for 300 seconds.
+2026-12-15 14:31:38,310 [main] INFO: Spawning worker 0 for channels: disgramtest,Team_Gemberry78,Seele_WW_Leak
+2026-12-15 14:31:41,322 [worker-0] INFO: Scraping messages from Telegram channel: disgramtest (Attempt 1)
+2026-12-15 14:31:42,419 [worker-0] INFO: Scraping messages from Telegram channel: Team_Gemberry78 (Attempt 1)
+2026-12-15 14:31:48,510 [worker-0] INFO: Scraping messages from Telegram channel: Seele_WW_Leak (Attempt 1)
+2026-12-15 14:31:53,523 [main] INFO: Spawning worker 1 for channels: waves_wuthering,stepleaker
+2026-12-15 14:31:56,821 [worker-1] INFO: Scraping messages from Telegram channel: waves_wuthering (Attempt 1)
+2026-12-15 14:31:59,514 [worker-1] INFO: Scraping messages from Telegram channel: stepleaker (Attempt 1)
+2026-12-15 14:32:02,121 [main] INFO: Completed full cycle. Sleeping for 300 seconds.
+2026-12-15 14:36:20,390 [main] INFO: Got difference for channel 1695568528 updates
+2026-12-15 14:37:02,121 [main] INFO: Spawning worker 0 for channels: disgramtest,Team_Gemberry78,Seele_WW_Leak
+2026-12-15 14:37:05,008 [worker-0] INFO: Scraping messages from Telegram channel: disgramtest (Attempt 1)
+2026-12-15 14:37:07,010 [worker-0] INFO: Scraping messages from Telegram channel: Team_Gemberry78 (Attempt 1)
+2026-12-15 14:37:10,423 [worker-0] INFO: Scraping messages from Telegram channel: Seele_WW_Leak (Attempt 1)
+2026-12-15 14:37:15,915 [main] INFO: Spawning worker 1 for channels: waves_wuthering,stepleaker
+2026-12-15 14:37:18,808 [worker-1] INFO: Scraping messages from Telegram channel: waves_wuthering (Attempt 1)
+2026-12-15 14:37:21,914 [worker-1] INFO: Scraping messages from Telegram channel: stepleaker (Attempt 1)
+2026-12-15 14:37:24,520 [main] INFO: Completed full cycle. Sleeping for 300 seconds.
+2026-12-15 14:42:24,521 [main] INFO: Spawning worker 0 for channels: disgramtest,Team_Gemberry78,Seele_WW_Leak
+2026-12-15 14:42:27,319 [worker-0] INFO: Scraping messages from Telegram channel: disgramtest (Attempt 1)
+2026-12-15 14:42:29,920 [worker-0] INFO: Scraping messages from Telegram channel: Team_Gemberry78 (Attempt 1)
+2026-12-15 14:42:33,020 [worker-0] INFO: Scraping messages from Telegram channel: Seele_WW_Leak (Attempt 1)
+2026-12-15 14:42:38,324 [main] INFO: Spawning worker 1 for channels: waves_wuthering,stepleaker
+2026-12-15 14:42:41,412 [worker-1] INFO: Scraping messages from Telegram channel: waves_wuthering (Attempt 1)
+2026-12-15 14:42:44,620 [worker-1] INFO: Scraping messages from Telegram channel: stepleaker (Attempt 1)
+2026-12-15 14:42:47,122 [main] INFO: Completed full cycle. Sleeping for 300 seconds.
+2026-12-15 14:47:47,123 [main] INFO: Spawning worker 0 for channels: disgramtest,Team_Gemberry78,Seele_WW_Leak
+2026-12-15 14:47:49,911 [worker-0] INFO: Scraping messages from Telegram channel: disgramtest (Attempt 1)
+2026-12-15 14:47:52,322 [worker-0] INFO: Scraping messages from Telegram channel: Team_Gemberry78 (Attempt 1)
+2026-12-15 14:47:55,813 [worker-0] INFO: Scraping messages from Telegram channel: Seele_WW_Leak (Attempt 1)
+2026-12-15 14:48:01,041 [main] INFO: Spawning worker 1 for channels: waves_wuthering,stepleaker
+2026-12-15 14:48:04,215 [worker-1] INFO: Scraping messages from Telegram channel: waves_wuthering (Attempt 1)
+2026-12-15 14:48:08,815 [worker-1] INFO: Scraping messages from Telegram channel: stepleaker (Attempt 1)
+2026-12-15 14:48:11,325 [main] INFO: Completed full cycle. Sleeping for 300 seconds.
+2026-12-15 14:53:11,408 [main] INFO: Spawning worker 0 for channels: disgramtest,Team_Gemberry78,Seele_WW_Leak
+2026-12-15 14:53:14,214 [worker-0] INFO: Scraping messages from Telegram channel: disgramtest (Attempt 1)
+2026-12-15 14:53:15,619 [worker-0] INFO: Scraping messages from Telegram channel: Team_Gemberry78 (Attempt 1)
+2026-12-15 14:53:18,215 [worker-0] INFO: Scraping messages from Telegram channel: Seele_WW_Leak (Attempt 1)
+2026-12-15 14:53:22,828 [main] INFO: Spawning worker 1 for channels: waves_wuthering,stepleaker
+2026-12-15 14:53:26,212 [worker-1] INFO: Scraping messages from Telegram channel: waves_wuthering (Attempt 1)
+2026-12-15 14:53:29,121 [worker-1] INFO: Scraping messages from Telegram channel: stepleaker (Attempt 1)
+2026-12-15 14:53:31,619 [main] INFO: Completed full cycle. Sleeping for 300 seconds.
+2026-12-15 14:58:31,619 [main] INFO: Spawning worker 0 for channels: disgramtest,Team_Gemberry78,Seele_WW_Leak
+2026-12-15 14:58:34,409 [worker-0] INFO: Scraping messages from Telegram channel: disgramtest (Attempt 1)
+2026-12-15 14:58:35,420 [worker-0] INFO: Scraping messages from Telegram channel: Team_Gemberry78 (Attempt 1)
+2026-12-15 14:58:38,611 [worker-0] INFO: Scraping messages from Telegram channel: Seele_WW_Leak (Attempt 1)
+2026-12-15 14:58:43,426 [main] INFO: Spawning worker 1 for channels: waves_wuthering,stepleaker
+2026-12-15 14:58:46,417 [worker-1] INFO: Scraping messages from Telegram channel: waves_wuthering (Attempt 1)
+2026-12-15 14:58:49,610 [worker-1] INFO: Scraping messages from Telegram channel: stepleaker (Attempt 1)
+2026-12-15 14:58:52,118 [main] INFO: Completed full cycle. Sleeping for 300 seconds.
+2026-12-15 15:03:52,119 [main] INFO: Spawning worker 0 for channels: disgramtest,Team_Gemberry78,Seele_WW_Leak
+2026-12-15 15:03:55,110 [worker-0] INFO: Scraping messages from Telegram channel: disgramtest (Attempt 1)
+2026-12-15 15:03:58,617 [worker-0] INFO: Scraping messages from Telegram channel: Team_Gemberry78 (Attempt 1)
+2026-12-15 15:04:01,213 [worker-0] INFO: Scraping messages from Telegram channel: Seele_WW_Leak (Attempt 1)
+2026-12-15 15:04:05,922 [main] INFO: Spawning worker 1 for channels: waves_wuthering,stepleaker
+2026-12-15 15:04:09,422 [worker-1] INFO: Scraping messages from Telegram channel: waves_wuthering (Attempt 1)
+2026-12-15 15:04:13,912 [worker-1] INFO: Scraping messages from Telegram channel: stepleaker (Attempt 1)
+2026-12-15 15:04:16,922 [main] INFO: Completed full cycle. Sleeping for 300 seconds.
+2026-12-15 15:09:16,923 [main] INFO: Spawning worker 0 for channels: disgramtest,Team_Gemberry78,Seele_WW_Leak
+2026-12-15 15:09:19,823 [worker-0] INFO: Scraping messages from Telegram channel: disgramtest (Attempt 1)
+2026-12-15 15:09:21,619 [worker-0] INFO: Scraping messages from Telegram channel: Team_Gemberry78 (Attempt 1)
+2026-12-15 15:09:25,208 [worker-0] INFO: Scraping messages from Telegram channel: Seele_WW_Leak (Attempt 1)
+2026-12-15 15:09:31,021 [main] INFO: Spawning worker 1 for channels: waves_wuthering,stepleaker
+2026-12-15 15:09:34,409 [worker-1] INFO: Scraping messages from Telegram channel: waves_wuthering (Attempt 1)
+2026-12-15 15:09:37,514 [worker-1] INFO: Scraping messages from Telegram channel: stepleaker (Attempt 1)
+2026-12-15 15:09:39,727 [main] INFO: Completed full cycle. Sleeping for 300 seconds.
+2026-12-15 15:14:39,808 [main] INFO: Spawning worker 0 for channels: disgramtest,Team_Gemberry78,Seele_WW_Leak
+2026-12-15 15:14:42,721 [worker-0] INFO: Scraping messages from Telegram channel: disgramtest (Attempt 1)
+2026-12-15 15:14:44,421 [worker-0] INFO: Scraping messages from Telegram channel: Team_Gemberry78 (Attempt 1)
+2026-12-15 15:14:47,626 [worker-0] INFO: Scraping messages from Telegram channel: Seele_WW_Leak (Attempt 1)
+2026-12-15 15:14:52,621 [main] INFO: Spawning worker 1 for channels: waves_wuthering,stepleaker
+2026-12-15 15:14:55,520 [worker-1] INFO: Scraping messages from Telegram channel: waves_wuthering (Attempt 1)
+2026-12-15 15:14:58,912 [worker-1] INFO: Scraping messages from Telegram channel: stepleaker (Attempt 1)
+2026-12-15 15:15:01,918 [main] INFO: Completed full cycle. Sleeping for 300 seconds.
+2026-12-15 15:20:01,919 [main] INFO: Spawning worker 0 for channels: disgramtest,Team_Gemberry78,Seele_WW_Leak
+2026-12-15 15:20:04,813 [worker-0] INFO: Scraping messages from Telegram channel: disgramtest (Attempt 1)
+2026-12-15 15:20:06,919 [worker-0] INFO: Scraping messages from Telegram channel: Team_Gemberry78 (Attempt 1)
+2026-12-15 15:20:11,118 [worker-0] INFO: Scraping messages from Telegram channel: Seele_WW_Leak (Attempt 1)
+2026-12-15 15:20:15,814 [main] INFO: Spawning worker 1 for channels: waves_wuthering,stepleaker
+2026-12-15 15:20:18,810 [worker-1] INFO: Scraping messages from Telegram channel: waves_wuthering (Attempt 1)
+2026-12-15 15:20:22,817 [worker-1] INFO: Scraping messages from Telegram channel: stepleaker (Attempt 1)
+2026-12-15 15:20:26,916 [main] INFO: Completed full cycle. Sleeping for 300 seconds.
+2026-12-15 15:25:26,917 [main] INFO: Spawning worker 0 for channels: disgramtest,Team_Gemberry78,Seele_WW_Leak
+2026-12-15 15:25:30,120 [worker-0] INFO: Scraping messages from Telegram channel: disgramtest (Attempt 1)
+2026-12-15 15:25:31,920 [worker-0] INFO: Scraping messages from Telegram channel: Team_Gemberry78 (Attempt 1)
+2026-12-15 15:25:35,912 [worker-0] INFO: Scraping messages from Telegram channel: Seele_WW_Leak (Attempt 1)
+2026-12-15 15:25:40,623 [main] INFO: Spawning worker 1 for channels: waves_wuthering,stepleaker
+2026-12-15 15:25:43,613 [worker-1] INFO: Scraping messages from Telegram channel: waves_wuthering (Attempt 1)
+2026-12-15 15:25:46,816 [worker-1] INFO: Scraping messages from Telegram channel: stepleaker (Attempt 1)
+2026-12-15 15:25:49,513 [main] INFO: Completed full cycle. Sleeping for 300 seconds.
+2026-12-15 15:30:49,514 [main] INFO: Spawning worker 0 for channels: disgramtest,Team_Gemberry78,Seele_WW_Leak
+2026-12-15 15:30:52,515 [worker-0] INFO: Scraping messages from Telegram channel: disgramtest (Attempt 1)
+2026-12-15 15:30:54,117 [worker-0] INFO: Scraping messages from Telegram channel: Team_Gemberry78 (Attempt 1)
+2026-12-15 15:30:57,424 [worker-0] INFO: Scraping messages from Telegram channel: Seele_WW_Leak (Attempt 1)
+2026-12-15 15:31:06,223 [main] INFO: Spawning worker 1 for channels: waves_wuthering,stepleaker
+2026-12-15 15:31:09,807 [worker-1] INFO: Scraping messages from Telegram channel: waves_wuthering (Attempt 1)
+2026-12-15 15:31:13,110 [worker-1] INFO: Scraping messages from Telegram channel: stepleaker (Attempt 1)
+2026-12-15 15:31:15,626 [main] INFO: Completed full cycle. Sleeping for 300 seconds.
+2026-12-15 15:36:15,709 [main] INFO: Spawning worker 0 for channels: disgramtest,Team_Gemberry78,Seele_WW_Leak
+2026-12-15 15:36:18,622 [worker-0] INFO: Scraping messages from Telegram channel: disgramtest (Attempt 1)
+2026-12-15 15:36:20,219 [worker-0] INFO: Scraping messages from Telegram channel: Team_Gemberry78 (Attempt 1)
+2026-12-15 15:36:23,409 [worker-0] INFO: Scraping messages from Telegram channel: Seele_WW_Leak (Attempt 1)
+2026-12-15 15:36:28,817 [main] INFO: Spawning worker 1 for channels: waves_wuthering,stepleaker
+2026-12-15 15:36:31,822 [worker-1] INFO: Scraping messages from Telegram channel: waves_wuthering (Attempt 1)
+2026-12-15 15:36:35,116 [worker-1] INFO: Scraping messages from Telegram channel: stepleaker (Attempt 1)
+2026-12-15 15:36:37,823 [main] INFO: Completed full cycle. Sleeping for 300 seconds.
+2026-12-15 15:41:37,908 [main] INFO: Spawning worker 0 for channels: disgramtest,Team_Gemberry78,Seele_WW_Leak
+2026-12-15 15:41:40,815 [worker-0] INFO: Scraping messages from Telegram channel: disgramtest (Attempt 1)
+2026-12-15 15:41:42,017 [worker-0] INFO: Scraping messages from Telegram channel: Team_Gemberry78 (Attempt 1)
+2026-12-15 15:41:46,320 [worker-0] INFO: Scraping messages from Telegram channel: Seele_WW_Leak (Attempt 1)
+2026-12-15 15:41:51,623 [main] INFO: Spawning worker 1 for channels: waves_wuthering,stepleaker
+2026-12-15 15:41:54,808 [worker-1] INFO: Scraping messages from Telegram channel: waves_wuthering (Attempt 1)
+2026-12-15 15:41:57,921 [worker-1] INFO: Scraping messages from Telegram channel: stepleaker (Attempt 1)
+2026-12-15 15:42:01,026 [main] INFO: Completed full cycle. Sleeping for 300 seconds.
+2026-12-15 15:47:01,027 [main] INFO: Spawning worker 0 for channels: disgramtest,Team_Gemberry78,Seele_WW_Leak
+2026-12-15 15:47:04,957 [worker-0] INFO: Scraping messages from Telegram channel: disgramtest (Attempt 1)
+2026-12-15 15:47:06,613 [worker-0] INFO: Scraping messages from Telegram channel: Team_Gemberry78 (Attempt 1)
+2026-12-15 15:47:09,614 [worker-0] INFO: Scraping messages from Telegram channel: Seele_WW_Leak (Attempt 1)
+2026-12-15 15:47:15,818 [main] INFO: Spawning worker 1 for channels: waves_wuthering,stepleaker
+2026-12-15 15:47:19,121 [worker-1] INFO: Scraping messages from Telegram channel: waves_wuthering (Attempt 1)
+2026-12-15 15:47:23,811 [worker-1] INFO: Scraping messages from Telegram channel: stepleaker (Attempt 1)
+2026-12-15 15:47:26,321 [main] INFO: Completed full cycle. Sleeping for 300 seconds.
+2026-12-15 15:51:21,080 [main] INFO: Got difference for channel 1695568528 updates
+2026-12-15 15:52:26,322 [main] INFO: Spawning worker 0 for channels: disgramtest,Team_Gemberry78,Seele_WW_Leak
+2026-12-15 15:52:29,213 [worker-0] INFO: Scraping messages from Telegram channel: disgramtest (Attempt 1)
+2026-12-15 15:52:30,920 [worker-0] INFO: Scraping messages from Telegram channel: Team_Gemberry78 (Attempt 1)
+2026-12-15 15:52:34,116 [worker-0] INFO: Scraping messages from Telegram channel: Seele_WW_Leak (Attempt 1)
+2026-12-15 15:52:41,425 [main] INFO: Spawning worker 1 for channels: waves_wuthering,stepleaker
+2026-12-15 15:52:44,421 [worker-1] INFO: Scraping messages from Telegram channel: waves_wuthering (Attempt 1)
+2026-12-15 15:52:48,119 [worker-1] INFO: New message sent: https://t.me/waves_wuthering/14049
+2026-12-15 15:52:49,639 [worker-1] INFO: cryptg detected, it will be used for encryption
+2026-12-15 15:52:50,137 [worker-1] INFO: Connecting to 91.108.56.190:443/TcpFull...
+2026-12-15 15:52:50,208 [worker-1] INFO: Connection to 91.108.56.190:443/TcpFull complete!
+2026-12-15 15:52:50,620 [worker-1] INFO: Telethon connected successfully to DC 5 at 91.108.56.190
+2026-12-15 15:52:50,717 [worker-1] INFO: Starting direct file download in chunks of 131072 at 0, stride 131072
+2026-12-15 15:52:50,861 [worker-1] INFO: Sending message to Discord: https://t.me/waves_wuthering/14049
+2026-12-15 15:52:52,688 [worker-1] INFO: Message sent successfully.
+2026-12-15 15:52:52,688 [worker-1] INFO: Scraping messages from Telegram channel: stepleaker (Attempt 1)
+2026-12-15 15:52:55,929 [main] INFO: Completed full cycle. Sleeping for 300 seconds.
+2026-12-15 15:57:55,929 [main] INFO: Spawning worker 0 for channels: disgramtest,Team_Gemberry78,Seele_WW_Leak
+2026-12-15 15:57:58,714 [worker-0] INFO: Scraping messages from Telegram channel: disgramtest (Attempt 1)
+2026-12-15 15:57:59,820 [worker-0] INFO: Scraping messages from Telegram channel: Team_Gemberry78 (Attempt 1)
+2026-12-15 15:58:03,720 [worker-0] INFO: Scraping messages from Telegram channel: Seele_WW_Leak (Attempt 1)
+2026-12-15 15:58:09,627 [main] INFO: Spawning worker 1 for channels: waves_wuthering,stepleaker
+2026-12-15 15:58:12,716 [worker-1] INFO: Scraping messages from Telegram channel: waves_wuthering (Attempt 1)
+2026-12-15 15:58:16,222 [worker-1] INFO: Scraping messages from Telegram channel: stepleaker (Attempt 1)
+2026-12-15 15:58:18,517 [main] INFO: Completed full cycle. Sleeping for 300 seconds.
+2026-12-15 16:03:18,518 [main] INFO: Spawning worker 0 for channels: disgramtest,Team_Gemberry78,Seele_WW_Leak
+2026-12-15 16:03:21,921 [worker-0] INFO: Scraping messages from Telegram channel: disgramtest (Attempt 1)
+2026-12-15 16:03:23,424 [worker-0] INFO: Scraping messages from Telegram channel: Team_Gemberry78 (Attempt 1)
+2026-12-15 16:03:29,916 [worker-0] INFO: Scraping messages from Telegram channel: Seele_WW_Leak (Attempt 1)
+2026-12-15 16:03:34,923 [main] INFO: Spawning worker 1 for channels: waves_wuthering,stepleaker
+2026-12-15 16:03:37,821 [worker-1] INFO: Scraping messages from Telegram channel: waves_wuthering (Attempt 1)
+2026-12-15 16:03:41,917 [worker-1] INFO: Scraping messages from Telegram channel: stepleaker (Attempt 1)
+2026-12-15 16:03:46,118 [main] INFO: Completed full cycle. Sleeping for 300 seconds.
+2026-12-15 16:08:46,119 [main] INFO: Spawning worker 0 for channels: disgramtest,Team_Gemberry78,Seele_WW_Leak
+2026-12-15 16:08:49,208 [worker-0] INFO: Scraping messages from Telegram channel: disgramtest (Attempt 1)
+2026-12-15 16:08:50,414 [worker-0] INFO: Scraping messages from Telegram channel: Team_Gemberry78 (Attempt 1)
+2026-12-15 16:08:54,122 [worker-0] INFO: Scraping messages from Telegram channel: Seele_WW_Leak (Attempt 1)
+2026-12-15 16:09:01,418 [main] INFO: Spawning worker 1 for channels: waves_wuthering,stepleaker
+2026-12-15 16:09:04,509 [worker-1] INFO: Scraping messages from Telegram channel: waves_wuthering (Attempt 1)
+2026-12-15 16:09:09,013 [worker-1] INFO: Scraping messages from Telegram channel: stepleaker (Attempt 1)
+2026-12-15 16:09:11,423 [main] INFO: Completed full cycle. Sleeping for 300 seconds.
+2026-12-15 16:14:11,424 [main] INFO: Spawning worker 0 for channels: disgramtest,Team_Gemberry78,Seele_WW_Leak
+2026-12-15 16:14:14,215 [worker-0] INFO: Scraping messages from Telegram channel: disgramtest (Attempt 1)
+2026-12-15 16:14:15,914 [worker-0] INFO: Scraping messages from Telegram channel: Team_Gemberry78 (Attempt 1)
+2026-12-15 16:14:19,514 [worker-0] INFO: Scraping messages from Telegram channel: Seele_WW_Leak (Attempt 1)
+2026-12-15 16:14:25,419 [main] INFO: Spawning worker 1 for channels: waves_wuthering,stepleaker
+2026-12-15 16:14:28,514 [worker-1] INFO: Scraping messages from Telegram channel: waves_wuthering (Attempt 1)
+2026-12-15 16:14:31,628 [worker-1] INFO: Scraping messages from Telegram channel: stepleaker (Attempt 1)
+2026-12-15 16:14:34,418 [main] INFO: Completed full cycle. Sleeping for 300 seconds.
+2026-12-15 16:19:34,419 [main] INFO: Spawning worker 0 for channels: disgramtest,Team_Gemberry78,Seele_WW_Leak
+2026-12-15 16:19:37,612 [worker-0] INFO: Scraping messages from Telegram channel: disgramtest (Attempt 1)
+2026-12-15 16:19:39,308 [worker-0] INFO: Scraping messages from Telegram channel: Team_Gemberry78 (Attempt 1)
+2026-12-15 16:19:42,014 [worker-0] INFO: Scraping messages from Telegram channel: Seele_WW_Leak (Attempt 1)
+2026-12-15 16:19:47,226 [main] INFO: Spawning worker 1 for channels: waves_wuthering,stepleaker
+2026-12-15 16:19:50,619 [worker-1] INFO: Scraping messages from Telegram channel: waves_wuthering (Attempt 1)
+2026-12-15 16:19:54,917 [worker-1] INFO: Scraping messages from Telegram channel: stepleaker (Attempt 1)
+2026-12-15 16:19:57,726 [main] INFO: Completed full cycle. Sleeping for 300 seconds.
+2026-12-15 16:24:57,727 [main] INFO: Spawning worker 0 for channels: disgramtest,Team_Gemberry78,Seele_WW_Leak
+2026-12-15 16:25:00,615 [worker-0] INFO: Scraping messages from Telegram channel: disgramtest (Attempt 1)
+2026-12-15 16:25:02,316 [worker-0] INFO: Scraping messages from Telegram channel: Team_Gemberry78 (Attempt 1)
+2026-12-15 16:25:06,013 [worker-0] INFO: Scraping messages from Telegram channel: Seele_WW_Leak (Attempt 1)
+2026-12-15 16:25:15,208 [main] INFO: Spawning worker 1 for channels: waves_wuthering,stepleaker
+2026-12-15 16:25:18,421 [worker-1] INFO: Scraping messages from Telegram channel: waves_wuthering (Attempt 1)
+2026-12-15 16:25:22,816 [worker-1] INFO: Scraping messages from Telegram channel: stepleaker (Attempt 1)
+2026-12-15 16:25:26,116 [main] INFO: Completed full cycle. Sleeping for 300 seconds.
+2026-12-15 16:30:26,117 [main] INFO: Spawning worker 0 for channels: disgramtest,Team_Gemberry78,Seele_WW_Leak
+2026-12-15 16:30:29,110 [worker-0] INFO: Scraping messages from Telegram channel: disgramtest (Attempt 1)
+2026-12-15 16:30:30,215 [worker-0] INFO: Scraping messages from Telegram channel: Team_Gemberry78 (Attempt 1)
+2026-12-15 16:30:33,410 [worker-0] INFO: Scraping messages from Telegram channel: Seele_WW_Leak (Attempt 1)
+2026-12-15 16:30:39,720 [main] INFO: Spawning worker 1 for channels: waves_wuthering,stepleaker
+2026-12-15 16:30:42,712 [worker-1] INFO: Scraping messages from Telegram channel: waves_wuthering (Attempt 1)
+2026-12-15 16:30:47,317 [worker-1] INFO: Scraping messages from Telegram channel: stepleaker (Attempt 1)
+2026-12-15 16:30:50,524 [main] INFO: Completed full cycle. Sleeping for 300 seconds.
+2026-12-15 16:35:50,525 [main] INFO: Spawning worker 0 for channels: disgramtest,Team_Gemberry78,Seele_WW_Leak
+2026-12-15 16:35:53,410 [worker-0] INFO: Scraping messages from Telegram channel: disgramtest (Attempt 1)
+2026-12-15 16:35:54,418 [worker-0] INFO: Scraping messages from Telegram channel: Team_Gemberry78 (Attempt 1)
+2026-12-15 16:35:58,519 [worker-0] INFO: Scraping messages from Telegram channel: Seele_WW_Leak (Attempt 1)
+2026-12-15 16:36:03,025 [main] INFO: Spawning worker 1 for channels: waves_wuthering,stepleaker
+2026-12-15 16:36:06,714 [worker-1] INFO: Scraping messages from Telegram channel: waves_wuthering (Attempt 1)
+2026-12-15 16:36:10,220 [worker-1] INFO: Scraping messages from Telegram channel: stepleaker (Attempt 1)
+2026-12-15 16:36:12,526 [main] INFO: Completed full cycle. Sleeping for 300 seconds.
+2026-12-15 16:41:12,608 [main] INFO: Spawning worker 0 for channels: disgramtest,Team_Gemberry78,Seele_WW_Leak
+2026-12-15 16:41:15,417 [worker-0] INFO: Scraping messages from Telegram channel: disgramtest (Attempt 1)
+2026-12-15 16:41:17,120 [worker-0] INFO: Scraping messages from Telegram channel: Team_Gemberry78 (Attempt 1)
+2026-12-15 16:41:20,520 [worker-0] INFO: Scraping messages from Telegram channel: Seele_WW_Leak (Attempt 1)
+2026-12-15 16:41:26,119 [main] INFO: Spawning worker 1 for channels: waves_wuthering,stepleaker
+2026-12-15 16:41:29,213 [worker-1] INFO: Scraping messages from Telegram channel: waves_wuthering (Attempt 1)
+2026-12-15 16:41:33,114 [worker-1] INFO: Scraping messages from Telegram channel: stepleaker (Attempt 1)
+2026-12-15 16:41:35,314 [main] INFO: Completed full cycle. Sleeping for 300 seconds.
+2026-12-15 16:46:35,315 [main] INFO: Spawning worker 0 for channels: disgramtest,Team_Gemberry78,Seele_WW_Leak
+2026-12-15 16:46:38,318 [worker-0] INFO: Scraping messages from Telegram channel: disgramtest (Attempt 1)
+2026-12-15 16:46:39,720 [worker-0] INFO: Scraping messages from Telegram channel: Team_Gemberry78 (Attempt 1)
+2026-12-15 16:46:43,008 [worker-0] INFO: Scraping messages from Telegram channel: Seele_WW_Leak (Attempt 1)
+2026-12-15 16:46:48,423 [main] INFO: Spawning worker 1 for channels: waves_wuthering,stepleaker
+2026-12-15 16:46:51,521 [worker-1] INFO: Scraping messages from Telegram channel: waves_wuthering (Attempt 1)
+2026-12-15 16:46:57,109 [worker-1] INFO: Scraping messages from Telegram channel: stepleaker (Attempt 1)
+2026-12-15 16:46:59,919 [main] INFO: Completed full cycle. Sleeping for 300 seconds.
+2026-12-15 16:51:59,920 [main] INFO: Spawning worker 0 for channels: disgramtest,Team_Gemberry78,Seele_WW_Leak
+2026-12-15 16:52:03,319 [worker-0] INFO: Scraping messages from Telegram channel: disgramtest (Attempt 1)
+2026-12-15 16:52:04,909 [worker-0] INFO: Scraping messages from Telegram channel: Team_Gemberry78 (Attempt 1)
+2026-12-15 16:52:08,617 [worker-0] INFO: Scraping messages from Telegram channel: Seele_WW_Leak (Attempt 1)
+2026-12-15 16:52:14,423 [main] INFO: Spawning worker 1 for channels: waves_wuthering,stepleaker
+2026-12-15 16:52:17,414 [worker-1] INFO: Scraping messages from Telegram channel: waves_wuthering (Attempt 1)
+2026-12-15 16:52:22,014 [worker-1] INFO: Scraping messages from Telegram channel: stepleaker (Attempt 1)
+2026-12-15 16:52:24,432 [main] INFO: Completed full cycle. Sleeping for 300 seconds.
+2026-12-15 16:57:24,509 [main] INFO: Spawning worker 0 for channels: disgramtest,Team_Gemberry78,Seele_WW_Leak
+2026-12-15 16:57:27,613 [worker-0] INFO: Scraping messages from Telegram channel: disgramtest (Attempt 1)
+2026-12-15 16:57:28,619 [worker-0] INFO: Scraping messages from Telegram channel: Team_Gemberry78 (Attempt 1)
+2026-12-15 16:57:31,713 [worker-0] INFO: Scraping messages from Telegram channel: Seele_WW_Leak (Attempt 1)
+2026-12-15 16:57:37,222 [main] INFO: Spawning worker 1 for channels: waves_wuthering,stepleaker
+2026-12-15 16:57:40,518 [worker-1] INFO: Scraping messages from Telegram channel: waves_wuthering (Attempt 1)
+2026-12-15 16:57:44,209 [worker-1] INFO: Scraping messages from Telegram channel: stepleaker (Attempt 1)
+2026-12-15 16:57:47,116 [main] INFO: Completed full cycle. Sleeping for 300 seconds.
+2026-12-15 17:02:47,117 [main] INFO: Spawning worker 0 for channels: disgramtest,Team_Gemberry78,Seele_WW_Leak
+2026-12-15 17:02:50,117 [worker-0] INFO: Scraping messages from Telegram channel: disgramtest (Attempt 1)
+2026-12-15 17:02:54,118 [worker-0] INFO: Scraping messages from Telegram channel: Team_Gemberry78 (Attempt 1)
+2026-12-15 17:02:57,408 [worker-0] INFO: Scraping messages from Telegram channel: Seele_WW_Leak (Attempt 1)
+2026-12-15 17:03:04,513 [main] INFO: Spawning worker 1 for channels: waves_wuthering,stepleaker
+2026-12-15 17:03:07,522 [worker-1] INFO: Scraping messages from Telegram channel: waves_wuthering (Attempt 1)
+2026-12-15 17:03:12,813 [worker-1] INFO: Scraping messages from Telegram channel: stepleaker (Attempt 1)
+2026-12-15 17:03:15,614 [main] INFO: Completed full cycle. Sleeping for 300 seconds.
+2026-12-15 17:08:15,615 [main] INFO: Spawning worker 0 for channels: disgramtest,Team_Gemberry78,Seele_WW_Leak
+2026-12-15 17:08:18,614 [worker-0] INFO: Scraping messages from Telegram channel: disgramtest (Attempt 1)
+2026-12-15 17:08:22,626 [worker-0] INFO: Scraping messages from Telegram channel: Team_Gemberry78 (Attempt 1)
+2026-12-15 17:08:25,411 [worker-0] INFO: Scraping messages from Telegram channel: Seele_WW_Leak (Attempt 1)
+2026-12-15 17:08:30,016 [main] INFO: Spawning worker 1 for channels: waves_wuthering,stepleaker
+2026-12-15 17:08:33,012 [worker-1] INFO: Scraping messages from Telegram channel: waves_wuthering (Attempt 1)
+2026-12-15 17:08:37,716 [worker-1] INFO: Scraping messages from Telegram channel: stepleaker (Attempt 1)
+2026-12-15 17:08:40,317 [main] INFO: Completed full cycle. Sleeping for 300 seconds.
+2026-12-15 17:08:40,666 [main] WARNING: Task queue depth is 1
+2026-12-15 17:13:40,318 [main] INFO: Spawning worker 0 for channels: disgramtest,Team_Gemberry78,Seele_WW_Leak
+2026-12-15 17:13:43,420 [worker-0] INFO: Scraping messages from Telegram channel: disgramtest (Attempt 1)
+2026-12-15 17:13:45,122 [worker-0] INFO: Scraping messages from Telegram channel: Team_Gemberry78 (Attempt 1)
+2026-12-15 17:13:48,219 [worker-0] INFO: Scraping messages from Telegram channel: Seele_WW_Leak (Attempt 1)
+2026-12-15 17:13:53,424 [main] INFO: Spawning worker 1 for channels: waves_wuthering,stepleaker
+2026-12-15 17:13:56,322 [worker-1] INFO: Scraping messages from Telegram channel: waves_wuthering (Attempt 1)
+2026-12-15 17:14:01,618 [worker-1] INFO: Scraping messages from Telegram channel: stepleaker (Attempt 1)
+2026-12-15 17:14:03,917 [main] INFO: Completed full cycle. Sleeping for 300 seconds.
+2026-12-15 17:19:03,918 [main] INFO: Spawning worker 0 for channels: disgramtest,Team_Gemberry78,Seele_WW_Leak
+2026-12-15 17:19:07,219 [worker-0] INFO: Scraping messages from Telegram channel: disgramtest (Attempt 1)
+2026-12-15 17:19:10,110 [worker-0] INFO: Scraping messages from Telegram channel: Team_Gemberry78 (Attempt 1)
+2026-12-15 17:19:13,520 [worker-0] INFO: Scraping messages from Telegram channel: Seele_WW_Leak (Attempt 1)
+2026-12-15 17:19:18,723 [main] INFO: Spawning worker 1 for channels: waves_wuthering,stepleaker
+2026-12-15 17:19:21,813 [worker-1] INFO: Scraping messages from Telegram channel: waves_wuthering (Attempt 1)
+2026-12-15 17:19:24,521 [worker-1] INFO: Scraping messages from Telegram channel: stepleaker (Attempt 1)
+2026-12-15 17:19:28,517 [main] INFO: Completed full cycle. Sleeping for 300 seconds.
+2026-12-15 17:24:28,517 [main] INFO: Spawning worker 0 for channels: disgramtest,Team_Gemberry78,Seele_WW_Leak
+2026-12-15 17:24:31,611 [worker-0] INFO: Scraping messages from Telegram channel: disgramtest (Attempt 1)
+2026-12-15 17:24:33,821 [worker-0] INFO: Scraping messages from Telegram channel: Team_Gemberry78 (Attempt 1)
+2026-12-15 17:24:37,311 [worker-0] INFO: Scraping messages from Telegram channel: Seele_WW_Leak (Attempt 1)
+2026-12-15 17:24:42,014 [main] INFO: Spawning worker 1 for channels: waves_wuthering,stepleaker
+2026-12-15 17:24:44,915 [worker-1] INFO: Scraping messages from Telegram channel: waves_wuthering (Attempt 1)
+2026-12-15 17:24:48,509 [worker-1] INFO: Scraping messages from Telegram channel: stepleaker (Attempt 1)
+2026-12-15 17:24:50,822 [main] INFO: Completed full cycle. Sleeping for 300 seconds.
+2026-12-15 17:29:50,823 [main] INFO: Spawning worker 0 for channels: disgramtest,Team_Gemberry78,Seele_WW_Leak
+2026-12-15 17:29:53,812 [worker-0] INFO: Scraping messages from Telegram channel: disgramtest (Attempt 1)
+2026-12-15 17:29:54,916 [worker-0] INFO: Scraping messages from Telegram channel: Team_Gemberry78 (Attempt 1)
+2026-12-15 17:30:00,311 [worker-0] INFO: Scraping messages from Telegram channel: Seele_WW_Leak (Attempt 1)
+2026-12-15 17:30:09,722 [main] INFO: Spawning worker 1 for channels: waves_wuthering,stepleaker
+2026-12-15 17:30:12,714 [worker-1] INFO: Scraping messages from Telegram channel: waves_wuthering (Attempt 1)
+2026-12-15 17:30:16,510 [worker-1] INFO: Scraping messages from Telegram channel: stepleaker (Attempt 1)
+2026-12-15 17:30:19,522 [main] INFO: Completed full cycle. Sleeping for 300 seconds.
+2026-12-15 17:35:19,523 [main] INFO: Spawning worker 0 for channels: disgramtest,Team_Gemberry78,Seele_WW_Leak
+2026-12-15 17:35:22,922 [worker-0] INFO: Scraping messages from Telegram channel: disgramtest (Attempt 1)
+2026-12-15 17:35:24,809 [worker-0] INFO: Scraping messages from Telegram channel: Team_Gemberry78 (Attempt 1)
+2026-12-15 17:35:28,613 [worker-0] INFO: Scraping messages from Telegram channel: Seele_WW_Leak (Attempt 1)
+2026-12-15 17:35:34,208 [main] INFO: Spawning worker 1 for channels: waves_wuthering,stepleaker
+2026-12-15 17:35:38,013 [worker-1] INFO: Scraping messages from Telegram channel: waves_wuthering (Attempt 1)
+2026-12-15 17:35:41,522 [worker-1] INFO: Scraping messages from Telegram channel: stepleaker (Attempt 1)
+2026-12-15 17:35:44,315 [main] INFO: Completed full cycle. Sleeping for 300 seconds.
+2026-12-15 17:40:44,316 [main] INFO: Spawning worker 0 for channels: disgramtest,Team_Gemberry78,Seele_WW_Leak
+2026-12-15 17:40:47,319 [worker-0] INFO: Scraping messages from Telegram channel: disgramtest (Attempt 1)
+2026-12-15 17:40:49,120 [worker-0] INFO: Scraping messages from Telegram channel: Team_Gemberry78 (Attempt 1)
+2026-12-15 17:40:51,922 [worker-0] INFO: Scraping messages from Telegram channel: Seele_WW_Leak (Attempt 1)
+2026-12-15 17:40:57,423 [main] INFO: Spawning worker 1 for channels: waves_wuthering,stepleaker
+2026-12-15 17:41:00,508 [worker-1] INFO: Scraping messages from Telegram channel: waves_wuthering (Attempt 1)
+2026-12-15 17:41:04,121 [worker-1] INFO: Scraping messages from Telegram channel: stepleaker (Attempt 1)
+2026-12-15 17:41:07,425 [main] INFO: Completed full cycle. Sleeping for 300 seconds.
+2026-12-15 17:46:07,508 [main] INFO: Spawning worker 0 for channels: disgramtest,Team_Gemberry78,Seele_WW_Leak
+2026-12-15 17:46:11,108 [worker-0] INFO: Scraping messages from Telegram channel: disgramtest (Attempt 1)
+2026-12-15 17:46:12,317 [worker-0] INFO: Scraping messages from Telegram channel: Team_Gemberry78 (Attempt 1)
+2026-12-15 17:46:17,622 [worker-0] INFO: Scraping messages from Telegram channel: Seele_WW_Leak (Attempt 1)
+2026-12-15 17:46:22,321 [main] INFO: Spawning worker 1 for channels: waves_wuthering,stepleaker
+2026-12-15 17:46:25,525 [worker-1] INFO: Scraping messages from Telegram channel: waves_wuthering (Attempt 1)
+2026-12-15 17:46:29,619 [worker-1] INFO: Scraping messages from Telegram channel: stepleaker (Attempt 1)
+2026-12-15 17:46:32,524 [main] INFO: Completed full cycle. Sleeping for 300 seconds.
+2026-12-15 17:51:32,525 [main] INFO: Spawning worker 0 for channels: disgramtest,Team_Gemberry78,Seele_WW_Leak
+2026-12-15 17:51:35,822 [worker-0] INFO: Scraping messages from Telegram channel: disgramtest (Attempt 1)
+2026-12-15 17:51:37,518 [worker-0] INFO: Scraping messages from Telegram channel: Team_Gemberry78 (Attempt 1)
+2026-12-15 17:51:40,711 [worker-0] INFO: Scraping messages from Telegram channel: Seele_WW_Leak (Attempt 1)
+2026-12-15 17:51:45,627 [main] INFO: Spawning worker 1 for channels: waves_wuthering,stepleaker
+2026-12-15 17:51:48,616 [worker-1] INFO: Scraping messages from Telegram channel: waves_wuthering (Attempt 1)
+2026-12-15 17:51:52,208 [worker-1] INFO: Scraping messages from Telegram channel: stepleaker (Attempt 1)
+2026-12-15 17:51:54,324 [main] INFO: Completed full cycle. Sleeping for 300 seconds.
+2026-12-15 17:56:54,325 [main] INFO: Spawning worker 0 for channels: disgramtest,Team_Gemberry78,Seele_WW_Leak
+2026-12-15 17:56:57,113 [worker-0] INFO: Scraping messages from Telegram channel: disgramtest (Attempt 1)
+2026-12-15 17:56:58,618 [worker-0] INFO: Scraping messages from Telegram channel: Team_Gemberry78 (Attempt 1)
+2026-12-15 17:57:02,720 [worker-0] INFO: Scraping messages from Telegram channel: Seele_WW_Leak (Attempt 1)
+2026-12-15 17:57:09,921 [main] INFO: Spawning worker 1 for channels: waves_wuthering,stepleaker
+2026-12-15 17:57:13,017 [worker-1] INFO: Scraping messages from Telegram channel: waves_wuthering (Attempt 1)
+2026-12-15 17:57:16,408 [worker-1] INFO: Scraping messages from Telegram channel: stepleaker (Attempt 1)
+2026-12-15 17:57:20,227 [main] INFO: Completed full cycle. Sleeping for 300 seconds.
+2026-12-15 18:01:01,243 [main] INFO: Background commit triggered by scheduled, committing log changes...
+2026-12-15 18:01:01,993 [main] INFO: Successfully generated new GitHub App installation token
+2026-12-15 18:01:02,001 [main] INFO: Git authentication configured for repository: SimpNick6703/Disgram.git
+2026-12-15 18:01:04,059 [main] INFO: Log files to be committed: Disgram.log
