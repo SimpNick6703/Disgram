@@ -45390,3 +45390,37 @@ https://t.me/stepleaker/760
 2026-12-19 06:01:57,023 [main] INFO: Successfully generated new GitHub App installation token
 2026-12-19 06:01:57,030 [main] INFO: Git authentication configured for repository: SimpNick6703/Disgram.git
 2026-12-19 06:01:58,858 [main] INFO: Log files to be committed: Disgram.log
+2026-12-19 11:51:43,506 [main] INFO: Successfully pulled latest repository state
+2026-12-19 11:51:43,507 [main] INFO: Repository updated with latest changes
+2026-12-19 11:51:43,592 [main] INFO: Chunked 5 channels into 2 worker groups
+2026-12-19 11:51:43,592 [main] INFO: Starting Waitress WSGI server on port 10000...
+2026-12-19 11:51:43,593 [main] INFO: Disgram bot is running with health check endpoint.
+2026-12-19 11:51:43,594 [main] INFO: Spawning worker 0 for channels: disgramtest,Team_Gemberry78,Seele_WW_Leak
+2026-12-19 11:51:43,787 [main] INFO: Serving on http://0.0.0.0:10000
+2026-12-19 11:51:49,987 [worker-0] INFO: Scraping messages from Telegram channel: disgramtest (Attempt 1)
+2026-12-19 11:51:51,890 [worker-0] INFO: Scraping messages from Telegram channel: Team_Gemberry78 (Attempt 1)
+2026-12-19 11:51:59,088 [worker-0] INFO: Scraping messages from Telegram channel: Seele_WW_Leak (Attempt 1)
+2026-12-19 11:52:05,284 [main] WARNING: Task queue depth is 1
+2026-12-19 11:52:07,691 [main] WARNING: Task queue depth is 2
+2026-12-19 11:52:08,182 [main] WARNING: Task queue depth is 3
+2026-12-19 11:52:10,498 [main] INFO: Spawning worker 1 for channels: waves_wuthering,stepleaker
+2026-12-19 11:52:11,684 [main] INFO: cryptg detected, it will be used for encryption
+2026-12-19 11:52:13,287 [main] WARNING: Task queue depth is 4
+2026-12-19 11:52:17,384 [worker-1] INFO: Scraping messages from Telegram channel: waves_wuthering (Attempt 1)
+2026-12-19 11:52:18,246 [main] WARNING: Task queue depth is 5
+2026-12-19 11:52:19,282 [main] INFO: Connecting to 91.108.56.190:443/TcpFull...
+2026-12-19 11:52:19,285 [main] INFO: Connection to 91.108.56.190:443/TcpFull complete!
+2026-12-19 11:52:19,341 [main] INFO: Telethon connected successfully to DC 5 at 91.108.56.190
+2026-12-19 11:52:23,188 [worker-1] INFO: Scraping messages from Telegram channel: stepleaker (Attempt 1)
+2026-12-19 11:52:27,389 [main] INFO: Completed full cycle. Sleeping for 300 seconds.
+2026-12-19 11:57:27,390 [main] INFO: Spawning worker 0 for channels: disgramtest,Team_Gemberry78,Seele_WW_Leak
+2026-12-19 11:57:31,091 [worker-0] INFO: Scraping messages from Telegram channel: disgramtest (Attempt 1)
+2026-12-19 11:57:32,795 [worker-0] INFO: Scraping messages from Telegram channel: Team_Gemberry78 (Attempt 1)
+2026-12-19 11:57:37,087 [worker-0] INFO: Scraping messages from Telegram channel: Seele_WW_Leak (Attempt 1)
+2026-12-19 11:57:43,816 [main] INFO: Spawning worker 1 for channels: waves_wuthering,stepleaker
+2026-12-19 11:57:47,690 [worker-1] INFO: Scraping messages from Telegram channel: waves_wuthering (Attempt 1)
+2026-12-19 11:57:53,295 [worker-1] INFO: Scraping messages from Telegram channel: stepleaker (Attempt 1)
+2026-12-19 11:57:56,296 [main] INFO: Completed full cycle. Sleeping for 300 seconds.
+2026-12-19 12:01:41,796 [main] INFO: Background commit triggered by scheduled, committing log changes...
+2026-12-19 12:01:41,805 [main] INFO: Git authentication configured for repository: SimpNick6703/Disgram.git
+2026-12-19 12:01:43,765 [main] INFO: Log files to be committed: Disgram.log
